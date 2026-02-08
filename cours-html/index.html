@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- titre de la page -->
+    <title>Cours html de zero</title>
+    <!-- icon de l'onglet -->
+     <link rel="shorcut icon" href="./logo-head.png">
+</head>
+<body>
+    <nav>
+        <!-- UL = unordered list -->
+         <ul>
+            <li>Accueil</li>
+            <li>Boutique</li>
+            <li>
+                <a href="#form">Formulaire</a>
+            </li>
+         </ul>
+    </nav>
+    <header>
+        <!-- Un seul H1 par page -->
+        <h1>Ceci est le titre principal</h1>
+        <p>
+            text classique <em>text en italique</em> <strong>text en gras</strong>
+        </p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi consequuntur obcaecati, nulla quisquam eaque corporis neque earum aspernatur consequatur quas architecto praesentium numquam voluptatibus ducimus, molestiae veritatis magnam. Fuga, reprehenderit.</p>
+    </header>
+
+
+    <main>
+        <section>
+            <h2>ordered list</h2>
+            <ol>
+                <li>Ceci est une</li>
+                <li>List dans</li>
+                <li>l'ordre</li>
+            </ol>
+        </section>
+
+        <section>
+            <h3>Image en html</h3>
+            <img src="./bmw-serie8.jpg" height="200" alt="Bmw serie8">
+            <!-- l'Alte de l'image est pour l'accessibilite -->
+
+            <div>
+                <h4>Tableau</h4>
+                <table border="4" cellpadding="10" cellspacing="4" style="text-align: center">
+                <!-- thead est pour l'entete du tableau -->
+                <thead>
+                    <!-- tr ligne du tableau -->
+                    <tr>
+                        <!-- th colone header -->
+                        <th>Col 1</th>
+                        <th>Col 2</th>
+                        <th>Col 3</th>
+                    </tr>
+                </thead>
+                <!-- le corps du tableau -->
+                <tbody>
+                    <tr>
+                        <!-- colonne simple -->
+                        <td rowspan="2">Cell 1</td>
+                        <td>Cell 2</td>
+                        <td>Cell 3</td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2">Cell 4</td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+            <div>
+                <h5><span>&#8594;</span> liens</h5>
+                <a href="https://htmlcheatsheet.com" target="_blank">hmtl sheet cheat</a>
+            </div>
+            <div>
+                <h6><i>&#128190;</i>Video</h6>
+                <video src="./video-verdure.mp4" height="300" autoplay muted loop></video>
+            </div>
+        </section>
+
+        <section id="form">
+            <h2>Les formulaires</h2>
+            <form action="">
+                <!-- for et id permette de lier le label a linput -->
+                <label for="name">Nom</label>
+                <input type="text" id="name" placeholder="Entrer  votre nom">
+                <br>
+                <label for="age">Entrer votre age</label>
+                <input type="number" id="age" value="18">
+                <br>
+                <label for="gender">Genre</label>
+                <select id="Genre">
+                    <option value="Homme">Homme</option>
+                    <option value="Femme">Femme</option>
+                </select>
+                
+                <div>
+                    <input type="radio" name="type" id="human">
+                    <label for="human">Humain</label>
+
+                    <input type="radio" name="type" id="dog">
+                    <label for="dog">Chien</label>
+
+                    <input type="radio" name="type" id="cat">
+                    <label for="cat">Chat</label>
+                </div>
+                <textarea placeholder="vitre message..."
+                cols="20"
+                rows="5"></textarea>
+
+                <input type="checkbox" name="" id="cgv">
+                <label for="cgv">Accepter les conditions generales</label>
+
+                <input type="submit" value="Ceci est un button pour valider le formulaire">
+
+            </form>
+            <button>Ceci est un bouton</button>
+        </section>
+    </main>
+    <footer>
+        <!-- mail et envoie de fichiers -->
+         <a href="mailto:jrizack31@gmail.com">Contactez-moi</a>
+         <a href="./notice.txt" download="Notice">Telecharger la notice</a>
+    </footer>
+
+
+</body>
+</html>
